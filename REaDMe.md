@@ -63,6 +63,17 @@ Index of all notes in this repo, in study order.
 50. [NCS Group Interview Notes](50.ncs_group_interview_notes.md)
 51. [Legal RAG Pipeline (Azure)](51.legal_rag_pipeline_azure.md)
 52. [Guardrails](52.Guardrails.md)
+53. [Inference Cost Reduction](53.inference_cost_reduction.md)
+54. [vLLM](54.vllm.md)
+55. [LLM Training to Inference Overview](55.0.llm_training_to_inference_overview.md)
+55. [LLM Inference Fundamentals](55.llm_inference_fundamentals.md)
+56. [LLM Inference Optimization](56.llm_inference_optimization.md)
+57. [Ray](57.ray.md)
+58. [Fine-Tuning and LoRA](58.fine_tuning_lora.md)
+59. [Attacks](59.Attacks.md)
+60. [CORS](60.cors.md)
+61. [LAG SD](61.chatgpt_legal_rag_system_design.md)
+62. [SDLC SD](62.sdlc_automation_system_design.md)
 
 ## Other Notes
 
@@ -72,6 +83,9 @@ Index of all notes in this repo, in study order.
 - [Production Engineering Python Notes](production_engineering_python_notes.md)
 - [Decorators](decorators.md)
 - [DI](DI.md)
+- [Interview Questions (no sources)](<interview questions (no sources).md>)
+- [Interview Questions from Scraping](<interview questions from scraping.md>)
+- [Machine Learning Explained In Detail](Machine_Learning_Explained_In_Detail.md)
 
 ## Subfolders
 
@@ -80,5 +94,5 @@ Index of all notes in this repo, in study order.
 
 ## Other Files
 
-- [Job Description](job_description.txt)
-- [Resume (LaTeX)](resume.tex)
+- [Job Description](Resume/job_description.txt)
+- [Resume (LaTeX)](Resume/resume.tex)

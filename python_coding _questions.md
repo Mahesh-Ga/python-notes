@@ -105,7 +105,7 @@ print(all_substrings(s))
 
 7. return longest non repeating substring within a string
 
-- start from left and right pointer starting from index 0 
+- start from left and right pointer both starting from index 0 
 - increment right 
 - increment left when found dupplicate and increment 1 by where it is present earlier
 
