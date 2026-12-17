@@ -1,0 +1,172 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{fontawesome5}
+\usepackage{geometry}
+
+\geometry{top=0.4in, bottom=0.4in, left=0.45in, right=0.45in}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-2pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-3pt}]
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{0pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{1pt}\item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{\small#1} & \small #2 \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in, itemsep=1pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{1pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+    \textbf{\Huge \scshape \textcolor{MidnightBlue}{Mahesh Galande}} \\ \vspace{2pt}
+    \small \faPhone\ {9834559906} $|$ \href{mailto:maheshsg2016@gmail.com}{\textcolor{BrickRed}{\faEnvelope\ {maheshsg2016@gmail.com}}} $|$ 
+    \textcolor{BrickRed}{\faLinkedin\ \href{https://www.linkedin.com/in/mahesh-galande-235b09241/}{{LinkedIn}}} $|$ 
+    \textcolor{BrickRed}{\faCode\ \href{https://www.hackerrank.com/profile/maheshsg2016}{HackerRank}}
+\end{center}
+
+
+\vspace{-4pt}
+
+\begin{itemize}[leftmargin=0.15in, label={\textbullet}, itemsep=1pt]
+    \small
+    \item Full-stack engineer with \textbf{3+ years} delivering Generative AI solutions in production, using \textbf{Python (FastAPI)} on the backend and \textbf{React/TypeScript} on the frontend
+    \item Hands-on with \textbf{LLM integration, prompt engineering, RAG, embeddings, vector databases and agentic workflows}, including tool integration through \textbf{MCP}, human approval steps, and automated evaluation and tracing of agent output
+    \item Build secure microservices and REST APIs with OAuth2/JWT, and ship them as containers (Docker/Kubernetes) on Azure through \textbf{CI/CD} pipelines with automated tests and code-quality scans; working knowledge of Java and Spring Boot
+    \item Use \textbf{Claude Code} daily as part of how I develop, and review and test everything it writes before it is merged
+\end{itemize}
+
+%---------- SKILLS ----------
+\section{\textcolor{MidnightBlue}{Skills}}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=1pt]
+\small{
+\item \textbf{Languages:} Python, Java, TypeScript, JavaScript, SQL, C\#, HTML/CSS
+\item \textbf{GenAI \& Agents:} LLM Integration, Prompt Engineering, RAG Pipelines, Embeddings, Vector Databases, Knowledge Graphs, AI Agents, Multi-Agent Orchestration, Model Context Protocol (MCP), LLM Evaluation, Tracing \& Observability, Claude Code
+\item \textbf{AI Frameworks:} LangChain, LangGraph, Semantic Kernel, CrewAI, PydanticAI, LiteLLM, Microsoft Foundry, Spring AI, LangChain4j
+\item \textbf{Backend \& Frontend:} FastAPI, Flask, Celery, Spring Boot, React, TypeScript, RESTful Microservices, OpenAPI/Swagger, Event-Driven Architecture (AWS SNS/SQS), OAuth2, JWT
+\item \textbf{Databases:} PostgreSQL, MySQL, MSSQL, Neo4j, Redis, Cosmos DB
+\item \textbf{DevSecOps \& Testing:} Docker, Kubernetes, Azure, AWS, CI/CD, pytest, Jest, React Testing Library, SonarQube, Git, Jira, Postman
+}
+\end{itemize}
+
+%---------- EXPERIENCE ----------
+\section{\textcolor{MidnightBlue}{Experience}}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+      {Saxon AI}{Oct 2024 -- Present}
+      {Associate Consultant - Development Engineer, Level II}{}
+      \resumeItemListStart
+        \resumeItem{\textbf{SDLC Automation (core product):} Work on the team's flagship product, which automates parts of the software development lifecycle. Its agents split a request into steps and draft requirement docs, scaffold code modules and generate CI/CD scripts, with shared state passed between steps. Generated code and scripts wait for a reviewer's approval before they are committed. Added structured logging and tracing to see what each step did, and built evaluation pipelines that track output quality and catch regressions between agent releases. \textit{Tech Used: Python, LangGraph, CrewAI, Neo4j, Kubernetes, Docker, Azure, PostgreSQL}}
+        \resumeItem{\textbf{HRMS \& DevOps Agents:} Built agents for leave management, sprint tracking and timesheets, deployed as containerised services with Redis for session state. Integrated them with the company's HR system and Jira by exposing those operations as MCP servers, so any agent could call them as tools, using OAuth2 so each call runs with the requesting user's permissions. \textit{Tech Used: Python, FastAPI, MCP, OAuth2, Redis, Docker, Kubernetes, PostgreSQL, Azure}}
+        \resumeItem{\textbf{PO to SO Automation:} Built a microservice that reads incoming Purchase Orders, matches line items against catalogue and pricing data, and gives each match a confidence score. Orders above the threshold are raised as Sales Orders automatically; the rest go to a person for approval. Matching runs as background jobs on Celery workers behind REST APIs. \textit{Tech Used: Python, FastAPI, Celery, PostgreSQL, Redis, Docker, Azure}}
+        \resumeItem{\textbf{NL2SQL Chatbot:} Built a chatbot that turns a question in plain English into SQL, runs it on the database, and returns the answer together with the rows it came from, so users can check it. \textit{Tech Used: Python, FastAPI, LangChain, PostgreSQL, Redis}}
+        \resumeItem{\textbf{Testing \& Quality:} Write unit and integration tests with pytest for services and Jest and React Testing Library for the frontend. CI pipelines run SonarQube scans before merge.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Saxon AI}{Sept 2023 -- Sep 2024}
+      {Associate Consultant - Jr. Development Engineer, Level I}{}
+      \resumeItemListStart
+        \resumeItem{\textbf{RAG Chatbot:} Built a chatbot from scratch with retrieval-augmented responses that could answer from both documents and structured data. \textit{Tech Used: Python, LangChain, PostgreSQL, Neo4j}}
+        \resumeItem{Picked up embeddings and vector search along the way, and built the frontend for it. \textit{Tech Used: React, TypeScript, HTML, CSS}}
+        \resumeItem{\textbf{AI Document Classification:} Built an automated system to tag large volumes of incoming documents with metadata; accuracy improved by roughly 40\% through feature engineering and extraction logic. \textit{Tech Used: Python, FastAPI, Celery, PostgreSQL}}
+      \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%---------- PROJECTS ----------
+
+
+\section{\textcolor{MidnightBlue}{Projects}}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{Online Food Ordering System}{}
+    \resumeItemListStart
+    \resumeItem{Built a full-stack application with FastAPI REST APIs, a React frontend and PostgreSQL}
+    \resumeItem{Order events are published to AWS SNS and consumed from SQS queues, so tracking and delivery update asynchronously}
+    \resumeItem{Added JWT authentication and Redis-backed session caching; deployed with Docker on AWS}
+    \resumeItemListEnd
+
+\resumeProjectHeading
+{Graphical Password System}{}
+\resumeItemListStart
+\resumeItem{Developed secure login system resistant to shoulder surfing using color wheel approach}
+\resumeItem{Technologies used: Python, PostgreSQL}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%---------- EDUCATION ----------
+\section{\textcolor{MidnightBlue}{Education}}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Sunbeam Institute of Information Technology}{Pune}
+{PG-DAC (Diploma in Advanced Computing) -- 74.06\%}{2023}
+
+\resumeSubheading
+{Pune Institute of Computer Technology (PICT)}{Pune}
+{B.E. Electronics \& Telecommunication -- 8.87 CGPA}{2017 -- 2021}
+
+\resumeSubheading
+{M.S.G. College}{}
+{HSC -- 87.07\%}{2016 -- 2017}
+
+\resumeSubheading
+{K.B.H. Vidyalaya}{}
+{SSC -- 94.04\%}{2014 -- 2015}
+
+\resumeSubHeadingListEnd
+
+%---------- ADDITIONAL ----------
+\section{\textcolor{MidnightBlue}{Additional Information}}
+\begin{itemize}[leftmargin=0.15in, label={}, itemsep=1pt]
+\small{
+\item \textbf{Languages:} English, Hindi, Marathi  
+\item \textbf{Hobbies:} Playing Chess  
+\item \textbf{Achievement:} Gold Medal in Hackathon (PG-DAC)  
+}
+\end{itemize}
+
+\end{document}

@@ -132,3 +132,17 @@ def longest_unique_substring(s: str) -> str:
     return s[max_start : max_start + max_len]
 
 ```
+
+
+```python
+# dict basics
+
+def dict_understanding(data: dict):
+    for key, value in data.items():
+        ...
+
+    for key in data: ## key
+        ...
+    
+    return result
+```
